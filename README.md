@@ -5,10 +5,10 @@ The library uses the dictionary and presets from the [Ruby gem](https://github.c
 
 ## Elixir library
 
-Requires Elixir 1.17 or later. Add the GitHub repository to your Mix dependencies.
+Requires Elixir 1.17 or later. Add XKPassword to your Mix dependencies.
 
 ```elixir
-{:xkpassword, github: "ziyan-junaideen/ex_xkpassword", branch: "main"}
+{:xkpassword, "~> 0.1.0"}
 ```
 
 ```elixir
@@ -46,7 +46,7 @@ mix escript.build
 ./xkpassword --help
 ```
 
-To install it on your path, run `mix escript.install github ziyan-junaideen/ex_xkpassword branch main`
+To install it on your path, run `mix escript.install hex xkpassword`
 and include `~/.mix/escripts` (or `$MIX_HOME/escripts`) on your `PATH`.
 
 The CLI reads optional YAML defaults from `~/.xkpassword`, the same file used by
@@ -67,4 +67,4 @@ selected range must contain dictionary words at every length.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/ziyan-junaideen/ex_xkpassword/blob/main/LICENSE)
